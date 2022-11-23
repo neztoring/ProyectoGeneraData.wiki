@@ -1,1 +1,8 @@
-Welcome to the ProyectoGeneraData wiki!
+
+
+|Integrantes|
+|---------------|
+|Alberto Alvarez|
+|Arturo Reyna
+|Miguel Orjuela|
+|Nestor Pérez|
