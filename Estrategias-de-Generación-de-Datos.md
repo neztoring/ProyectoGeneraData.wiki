@@ -1,6 +1,6 @@
 
 ***
-**Generalidades**
+# # Generalidades
 ***
 
 
@@ -9,7 +9,7 @@
 - Para la implementación de los escenarios de prueba se utilizó la herramienta Playwright y el lenguaje TypeScript
 
 ***
-**Generación Datos Aleartorio - Faker**
+# Generación Datos Aleartorio - Faker
 ***
 
 **- Descripción**: Para la aplicación de esta estrategia en el proyecto, en la codificación de los escenarios de prueba se utilizó la libreria **faker** de **npm** la cual genera data fake que puede ser usada para Unit Testing y E2E testing para el llenado de formulario.
@@ -101,6 +101,93 @@ El código de los escenarios de esta estrategia se identifican en el proyecto Gi
 ***
 **Generación Datos A priori- Mockaroo**
 ***
+
+**- Descripción**: Para la aplicación de esta estrategia en el proyecto, en la codificación de los escenarios de prueba se utilizaron arhivos .json genrados con la herramienta Mockaroo la cual genera data fake relacionada y que puede ser usada para Unit Testing y E2E testing para el llenado de formulario.
+
+**- Implementación**: En la codificación de los test en los campos input de los formularios involucrados en el escenario se llenaron utilizando el archivo .json generado a través de la heramienta Mockaroo.
+
+
+
+``` typescript
+import { test, expect } from '@playwright/test';
+import { faker } from '@faker-js/faker'
+import { USERNAME, PASSWORD,GhostURL } from '../../properties.json';
+import data from '../../schema/schema_users_tags.json'; 
+
+test('TAG01. Crear Tag con datos básicos', async ({ page }) => {
+  await page.goto(GhostURL);
+  await page.getByPlaceholder('jamie@example.com').click();
+  await page.getByPlaceholder('jamie@example.com').fill(USERNAME);
+  await page.getByPlaceholder('jamie@example.com').press('Tab');
+  await page.getByPlaceholder('•••••••••••••••').fill(PASSWORD);
+  await page.getByPlaceholder('•••••••••••••••').press('Enter');
+  await page.getByRole('link', { name: 'Tags' }).click();
+
+  const dataTag=data[Math.floor(Math.random() * (999 - 0 + 1) +0)];
+  
+  await page.locator("//span[normalize-space()='New tag']").click();
+  await page.getByLabel('Name').click();
+  await page.getByLabel('Name').fill(dataTag.tag_name);
+
+  await page.getByRole('textbox', { name: 'Accent color picker' }).click();
+  await page.getByRole('textbox', { name: 'Accent color picker' }).fill(dataTag.tag_color);
+  await page.getByLabel('Slug').click();
+
+
+  await page.locator("(//textarea[@id='tag-description'])[1]").click();
+  await page.locator("(//textarea[@id='tag-description'])[1]").fill(dataTag.tag_description);
+
+
+  await page.getByRole('button', { name: 'Expand' }).first().click();
+  
+  await page.locator("(//input[@id='meta-title'])[1]").click();
+  await page.locator("(//input[@id='meta-title'])[1]").fill(dataTag.fb_title);
+
+
+  await page.locator("(//textarea[@id='meta-description'])[1]").click();
+  await page.locator("(//textarea[@id='meta-description'])[1]").fill(dataTag.fb_description);
+
+
+  
+  await page.getByRole('button', { name: 'Close' }).click();
+  await page.getByRole('button', { name: 'Save' }).click();
+ 
+  
+  await page.locator("(//a[normalize-space()='Tags'])[1]").click();
+  await page.locator("(//h3[normalize-space()='"+dataTag.tag_name+"'])[1]").click();
+
+    
+  await page.locator('#ember31').click();
+  await page.getByRole('link', { name: 'Sign out' }).click();
+ 
+  const locator2 = page.locator("(//span[contains(text(),'Sign in →')])[1]");
+  await expect(locator2).toBeVisible();
+
+ 
+});
+```
+* La variable **dataTag** se llena con el contenido del archivo **schema_users_tags.json** y se selecciona un elemento del arreglo de forma aleatorio. Este elemento contiene los datos relacionados generados para el Login y Tags.
+
+
+
+
+**- Escenarios de prueba**:
+En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores Aleatorio y Faker en las columnas Estrategia y Herramienta respectivamente
+
+
+**- Escenarios de pruebas en el proyecto**:
+
+
+El código de los escenarios de esta estrategia se identifican en el proyecto Git de la siguiente manera:
+
+**Directorio**: test\faker
+
+**Nombre del archivo**:[*Funcionalidad].spec.ts
+
+**Identificación escenario de prueba**: [*ID Escenario]+Nombre del escenario de prueba
+
+
+*Corresponde al valor de la columna de [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba)
 
 
 
