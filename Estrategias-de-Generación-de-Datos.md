@@ -12,6 +12,8 @@
 **Generación Datos Aleartorio - Faker**
 ***
 
+**- Descripción**: Para la aplicación de esta estrategia en el proyecto, en la codificación de los escenarios de prueba se utilizó la libreria **faker** de **npm** la cual genera data fake que puede ser usada para Unit Testing y E2E testing para el llenado de formulario.
+
 **- Implementación**: En la codificación de los test en los campos input de los formularios involucrados en el escenario se utiliza la librería faker para la generación de los datos de forma aleatoria 
 
 
