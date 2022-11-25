@@ -288,6 +288,8 @@ La siguientes es la estructura de los elementos para ser retornados por el API
 ![image](https://user-images.githubusercontent.com/20029761/204062240-eaab6fa5-69e4-4725-a28c-2604500d5f9a.png)
 * Esta es la info de la API expuesta y se generan 100 elementos en cada request.
 
+![image](https://user-images.githubusercontent.com/20029761/204062516-f6a0933f-ee27-4881-80a9-0c6a6a5be0e3.png)
+
 
 
 
