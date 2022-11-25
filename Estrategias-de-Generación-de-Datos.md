@@ -81,8 +81,11 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 El código de los escenarios de esta estrategia se identifican de la siguiente manera:
 
 Directorio: test\faker
+
 Nombre del archivo:[*Funcionalidad].spec.ts
+
 Identificación escenario de prueba: [*ID Escenario]+Nombre del escenario de prueba
+
 
 *Corresponde al valor de la columna de [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba)
 
