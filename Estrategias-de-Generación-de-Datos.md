@@ -16,6 +16,9 @@ Para la implementación de los escenarios de prueba se utilizó la herramienta P
 ![image](https://user-images.githubusercontent.com/20029761/204055629-68a7fbad-2eb9-4fe4-bd9a-a8d4d78ed640.png)
 
 
+**- Escenarios de prueba**:
+
+
 
 
 
