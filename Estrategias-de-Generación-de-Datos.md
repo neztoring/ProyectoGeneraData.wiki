@@ -10,6 +10,10 @@ Para la implementación de los escenarios de prueba se utilizó la herramienta P
 **Generación Datos Aleartorio - Faker**
 ***
 
+**- Implementación**: En la codificación de los test en los campos input de los formularios involucrados en el escenario se utiliza la librería faker para la generación de los datos de forma aleatoria 
+
+
+![image](https://user-images.githubusercontent.com/20029761/204055629-68a7fbad-2eb9-4fe4-bd9a-a8d4d78ed640.png)
 
 
 
