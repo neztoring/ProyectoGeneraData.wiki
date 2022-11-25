@@ -73,6 +73,17 @@ test('TAG01. Crear Tag con datos básicos', async ({ page }) => {
 En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores Aleatorio y Faker en las columnas Estrategia y Herramienta respectivamente
 
 
+**- Escenarios de pruebas en el proyecto**:
+
+![image](https://user-images.githubusercontent.com/20029761/204058563-bdc230e8-a447-481b-ad5c-59e73b3f6609.png)
+
+
+El código de los escenarios de esta estrategia se identifican de la siguiente manera:
+
+Directorio: test\faker
+Nombre del archivo:[ID funcioanlidad].spec.ts
+
+
 
 
 ***
