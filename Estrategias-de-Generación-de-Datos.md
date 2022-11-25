@@ -17,7 +17,7 @@ Para la implementación de los escenarios de prueba se utilizó la herramienta P
 
 
 **- Escenarios de prueba**:
-En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan la estrategi a aleatorio contiene 
+En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores Aleatorio y Faker en las columnas Estrategia y Herramienta respectivamente
 
 
 
