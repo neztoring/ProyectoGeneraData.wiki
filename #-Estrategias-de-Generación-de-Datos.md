@@ -192,7 +192,7 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 
 El código de los escenarios de esta estrategia se identifican en el proyecto Git de la siguiente manera:
 
-**Directorio**: test\faker
+**Directorio**: test\mockaroo
 
 **Nombre del archivo**:[*Funcionalidad].spec.ts
 
@@ -206,3 +206,102 @@ El código de los escenarios de esta estrategia se identifican en el proyecto Gi
 ***
 # Generación Datos pseduoaleatorio- Mockaroo
 ***
+
+**- Descripción**: Para la aplicación de esta estrategia en el proyecto, en la codificación de los escenarios de prueba se utiliza el llamado a un API de Mockaroo la cual genera data fake relacionada en cada petición realizada y que puede ser usada para Unit Testing y E2E testing en el llenado de formulario.
+
+**- Implementación**: En la codificación de los test en los campos input de los formularios involucrados en el escenario se llenaron realizando un request al API de Mockaroo la cual retorna un array de registros de tipo json.
+
+
+
+``` typescript
+import { test, expect, request } from '@playwright/test';
+import { faker } from '@faker-js/faker'
+import { USERNAME, PASSWORD,GhostURL,URL_PSEUDO_TAGS } from '../../properties.json';
+
+
+test('TAG01. Crear Tag con datos básicos', async ({ page, request }) => {
+  await page.goto(GhostURL);
+  await page.getByPlaceholder('jamie@example.com').click();
+  await page.getByPlaceholder('jamie@example.com').fill(USERNAME);
+  await page.getByPlaceholder('jamie@example.com').press('Tab');
+  await page.getByPlaceholder('•••••••••••••••').fill(PASSWORD);
+  await page.getByPlaceholder('•••••••••••••••').press('Enter');
+  await page.getByRole('link', { name: 'Tags' }).click();
+
+  const response = await request.get(URL_PSEUDO_TAGS);
+  let dataSpseudo= JSON.parse(await response.text());
+
+  const dataTag=dataSpseudo[Math.floor(Math.random() * (99 - 0 + 1) +0)];
+  
+  await page.locator("//span[normalize-space()='New tag']").click();
+  await page.getByLabel('Name').click();
+  await page.getByLabel('Name').fill(dataTag.tag_name);
+
+  await page.getByRole('textbox', { name: 'Accent color picker' }).click();
+  await page.getByRole('textbox', { name: 'Accent color picker' }).fill(dataTag.tag_color);
+  await page.getByLabel('Slug').click();
+
+
+  await page.locator("(//textarea[@id='tag-description'])[1]").click();
+  await page.locator("(//textarea[@id='tag-description'])[1]").fill(dataTag.tag_description);
+
+
+  await page.getByRole('button', { name: 'Expand' }).first().click();
+   await page.locator("(//input[@id='meta-title'])[1]").click();
+  await page.locator("(//input[@id='meta-title'])[1]").fill(dataTag.fb_title);
+
+  await page.locator("(//textarea[@id='meta-description'])[1]").click();
+  await page.locator("(//textarea[@id='meta-description'])[1]").fill(dataTag.fb_description);
+
+  await page.getByRole('button', { name: 'Close' }).click();
+  await page.getByRole('button', { name: 'Save' }).click();
+  
+  await page.locator("(//a[normalize-space()='Tags'])[1]").click();
+  await page.locator("(//h3[normalize-space()='"+dataTag.tag_name+"'])[1]").click();
+   
+  await page.locator('#ember31').click();
+  await page.getByRole('link', { name: 'Sign out' }).click();
+ 
+  const locator2 = page.locator("(//span[contains(text(),'Sign in →')])[1]");
+  await expect(locator2).toBeVisible();
+ 
+});
+```
+* La variable **response** se llena con la respuesta de invocar el API [**schema_users_tags.json** ](https://my.api.mockaroo.com/schema_users_tags.json?key=e1e37550) y luego se abaja  la respuesta en formato json a la variable dataTag donde se selecciona un elemento del arreglo de forma aleatorio. Este elemento contiene los datos relacionados generados para el Login y Tags.
+
+
+
+
+**- Escenarios de prueba**:
+En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores **A priori** y **Mockaroo** en las columnas Estrategia y Herramienta respectivamente
+
+
+
+**- API en Mockaroo**
+
+**- Para Login y Tag**
+La siguientes es la estructura de los elementos para ser retornados por el API
+![image](https://user-images.githubusercontent.com/20029761/204061228-16c05282-80f8-41c6-8603-f7c510d9a5c8.png)
+*El campo **empty_field** se genera para los escenarios donde se requiere realizar validaciones de obligatoriedad
+
+![image](https://user-images.githubusercontent.com/20029761/204062240-eaab6fa5-69e4-4725-a28c-2604500d5f9a.png)
+* Esta es la info de la API expuesta y se generan 100 elementos en cada request.
+
+
+
+
+
+**- Escenarios de pruebas en el proyecto**:
+
+
+El código de los escenarios de esta estrategia se identifican en el proyecto Git de la siguiente manera:
+
+**Directorio**: test\mockaroo
+
+**Nombre del archivo**:[*Funcionalidad]_pseudo.spec.ts
+
+**Identificación escenario de prueba**: [*ID Escenario]+Nombre del escenario de prueba
+
+
+*Corresponde al valor de la columna de [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba)
+
