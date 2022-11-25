@@ -1,6 +1,6 @@
 
 ***
-# # Generalidades
+# Generalidades
 ***
 
 
@@ -99,7 +99,7 @@ El código de los escenarios de esta estrategia se identifican en el proyecto Gi
 
 
 ***
-**Generación Datos A priori- Mockaroo**
+# Generación Datos A priori- Mockaroo
 ***
 
 **- Descripción**: Para la aplicación de esta estrategia en el proyecto, en la codificación de los escenarios de prueba se utilizaron arhivos .json genrados con la herramienta Mockaroo la cual genera data fake relacionada y que puede ser usada para Unit Testing y E2E testing para el llenado de formulario.
@@ -192,5 +192,5 @@ El código de los escenarios de esta estrategia se identifican en el proyecto Gi
 
 
 ***
-**Generación Datos pseduoaleatorio- Mockaroo**
+# Generación Datos pseduoaleatorio- Mockaroo
 ***
