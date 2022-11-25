@@ -172,7 +172,19 @@ test('TAG01. Crear Tag con datos básicos', async ({ page }) => {
 
 
 **- Escenarios de prueba**:
-En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores Aleatorio y Faker en las columnas Estrategia y Herramienta respectivamente
+En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escenarios que implementan esta estrategia se identifican por los valores **A priori** y **Mockaroo** en las columnas Estrategia y Herramienta respectivamente
+
+
+
+**- Data Generada**
+
+- Para Login y Tag
+![image](https://user-images.githubusercontent.com/20029761/204061228-16c05282-80f8-41c6-8603-f7c510d9a5c8.png)
+*El campo **empty_field** se genera para los escenarios donde se requiere realizar validaciones de obligatoriedad
+
+![image](https://user-images.githubusercontent.com/20029761/204061342-b6d0aa93-9b33-4254-8bb2-525f433fcab3.png)
+
+
 
 
 **- Escenarios de pruebas en el proyecto**:
