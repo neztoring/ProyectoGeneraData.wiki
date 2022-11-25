@@ -78,13 +78,13 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 ![image](https://user-images.githubusercontent.com/20029761/204058563-bdc230e8-a447-481b-ad5c-59e73b3f6609.png)
 
 
-El código de los escenarios de esta estrategia se identifican de la siguiente manera:
+El código de los escenarios de esta estrategia se identifican en el proyecto Git de la siguiente manera:
 
-Directorio: test\faker
+**Directorio**: test\faker
 
-Nombre del archivo:[*Funcionalidad].spec.ts
+**Nombre del archivo**:[*Funcionalidad].spec.ts
 
-Identificación escenario de prueba: [*ID Escenario]+Nombre del escenario de prueba
+**Identificación escenario de prueba**: [*ID Escenario]+Nombre del escenario de prueba
 
 
 *Corresponde al valor de la columna de [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba)
