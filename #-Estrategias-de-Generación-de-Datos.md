@@ -267,7 +267,8 @@ test('TAG01. Crear Tag con datos básicos', async ({ page, request }) => {
  
 });
 ```
-* La variable **response** se llena con la respuesta de invocar el API [**schema_users_tags.json** ](https://my.api.mockaroo.com/schema_users_tags.json?key=e1e37550) y luego se abaja  la respuesta en formato json a la variable dataTag donde se selecciona un elemento del arreglo de forma aleatorio. Este elemento contiene los datos relacionados generados para el Login y Tags.
+* La variable **response** se llena con la respuesta de invocar el API [**schema_users_tags.json** ](https://my.api.mockaroo.com/schema_users_tags.json?key=e1e37550) y luego se baja  la respuesta en formato json a la variable **dataTag** donde se selecciona un elemento del arreglo de forma aleatorio. Este elemento contiene los datos relacionados generados para el Login y Tags.
+* La propiedad URL_PSEUDO_TAGS del archivo properties.json contiene el apuntamiento al API de Mockaroo para los escenarios de Login y Tags.
 
 
 
