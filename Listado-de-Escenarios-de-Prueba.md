@@ -47,6 +47,6 @@
 |LOGIN|22|
 |TAGS|21|
 |Members|10|
-|Integration|1|
+|Integration|2|
 |Profile|18|
-|**TOTAL**|72|
+|**TOTAL**|73|
