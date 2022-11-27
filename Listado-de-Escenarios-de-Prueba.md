@@ -17,15 +17,15 @@
 15|Tags|TAG07|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings"->ir a Save->ir a Tags -> Validar que la lista contenga el nombre del tag creado-> ir a New Post->Agregar titulo del post->ir a Settings->en la lista de Tags seleccionar el tag creado->ir a Preview->ir a Posts->ir a Sign out-> Validar que exista el botón "Sign in"|Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 
 16|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-17|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-18|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-19|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-20|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-21|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-22|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-23|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-24|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-25|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+17|Members|ME02||Aleatorio/A priori/pseudo|Faker|Arturo
+18|Members|ME03||Aleatorio/A priori/pseudo|Faker|Arturo
+19|Members|ME04||Aleatorio/A priori/pseudo|Faker|Arturo
+20|Members|ME05||Aleatorio/A priori/pseudo|Faker|Arturo
+21|Members|ME06||Aleatorio/A priori/pseudo|Faker|Arturo
+22|Members|ME07||Aleatorio/A priori/pseudo|Faker|Arturo
+23|Members|ME08||Aleatorio/A priori/pseudo|Faker|Arturo
+24|Members|ME09||Aleatorio/A priori/pseudo|Faker|Arturo
+25|Members|ME10||Aleatorio/A priori/pseudo|Faker|Arturo
 
 
 
