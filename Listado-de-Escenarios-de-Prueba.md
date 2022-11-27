@@ -15,17 +15,26 @@
 13|Tags|TAG05|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings", el campo Name debe tener una longitid superior a 191->ir a Save-> Validar que se muestre el mensaje "Tag names cannot be longer than 191 characters.g" |Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 14|Tags|TAG06|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings", en el campo Color se deben ingresar letras->ir a Save-> Validar que se muestre el mensaje "The colour should be in valid hex format" ->ir a Sign out-> Validar que exista el botón "Sign in"|Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 15|Tags|TAG07|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings"->ir a Save->ir a Tags -> Validar que la lista contenga el nombre del tag creado-> ir a New Post->Agregar titulo del post->ir a Settings->en la lista de Tags seleccionar el tag creado->ir a Preview->ir a Posts->ir a Sign out-> Validar que exista el botón "Sign in"|Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
-
-16|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
-17|Members|ME02||Aleatorio/A priori/pseudo|Faker|Arturo
-18|Members|ME03||Aleatorio/A priori/pseudo|Faker|Arturo
-19|Members|ME04||Aleatorio/A priori/pseudo|Faker|Arturo
-20|Members|ME05||Aleatorio/A priori/pseudo|Faker|Arturo
-21|Members|ME06||Aleatorio/A priori/pseudo|Faker|Arturo
-22|Members|ME07||Aleatorio/A priori/pseudo|Faker|Arturo
-23|Members|ME08||Aleatorio/A priori/pseudo|Faker|Arturo
-24|Members|ME09||Aleatorio/A priori/pseudo|Faker|Arturo
-25|Members|ME10||Aleatorio/A priori/pseudo|Faker|Arturo
+16|Members|ME01||Aleatorio|Faker|Arturo
+17|Members|ME02||Aleatorio|Faker|Arturo
+18|Members|ME03||Aleatorio|Faker|Arturo
+19|Members|ME04||Aleatorio|Faker|Arturo
+20|Members|ME05||Aleatorio|Faker|Arturo
+21|Members|ME06||Aleatorio|Faker|Arturo
+22|Members|ME07||Aleatorio|Faker|Arturo
+23|Members|ME08||Aleatorio|Faker|Arturo
+24|Members|ME09||Aleatorio|Faker|Arturo
+25|Members|ME10||Aleatorio|Faker|Arturo
+26|Integration|IN01||Aleatorio/A priori|Faker/Mockaroo|Arturo
+27|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+28|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+29|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+30|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+31|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+32|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+33|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+34|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
+35|Profile|PR01||Aleatorio/Pseudo|Faker|Arturo
 
 
 
