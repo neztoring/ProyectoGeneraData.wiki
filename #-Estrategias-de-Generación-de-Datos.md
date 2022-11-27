@@ -181,9 +181,13 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 - Para Login y Tag
 ![image](https://user-images.githubusercontent.com/20029761/204061228-16c05282-80f8-41c6-8603-f7c510d9a5c8.png)
 *El campo **empty_field** se genera para los escenarios donde se requiere realizar validaciones de obligatoriedad
-
 ![image](https://user-images.githubusercontent.com/20029761/204061342-b6d0aa93-9b33-4254-8bb2-525f433fcab3.png)
 
+***
+- Para Page
+
+![image](https://user-images.githubusercontent.com/39011208/204145169-f6af992b-316f-4e30-87c4-fd7782d73984.png)
+![image](https://user-images.githubusercontent.com/39011208/204145201-4243eb4a-a290-4acb-b724-e8f33fd7a011.png)
 
 
 
@@ -290,8 +294,15 @@ La siguientes es la estructura de los elementos para ser retornados por el API
 
 ![image](https://user-images.githubusercontent.com/20029761/204062516-f6a0933f-ee27-4881-80a9-0c6a6a5be0e3.png)
 
+***
+- Para Page
 
+![image](https://user-images.githubusercontent.com/39011208/204145169-f6af992b-316f-4e30-87c4-fd7782d73984.png)
 
+![image](https://user-images.githubusercontent.com/39011208/204145519-0563cc04-87b4-4d5b-91ed-3fe3d0a9cde1.png)
+* Esta es la info de la API expuesta y se generan 100 elementos en cada request.
+
+![image](https://user-images.githubusercontent.com/39011208/204145572-4a0d4315-dffd-4a2c-ba59-2775981c7259.png)
 
 
 **- Escenarios de pruebas en el proyecto**:
