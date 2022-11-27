@@ -15,3 +15,17 @@
 13|Tags|TAG05|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings", el campo Name debe tener una longitid superior a 191->ir a Save-> Validar que se muestre el mensaje "Tag names cannot be longer than 191 characters.g" |Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 14|Tags|TAG06|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings", en el campo Color se deben ingresar letras->ir a Save-> Validar que se muestre el mensaje "The colour should be in valid hex format" ->ir a Sign out-> Validar que exista el botón "Sign in"|Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 15|Tags|TAG07|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings"->ir a Save->ir a Tags -> Validar que la lista contenga el nombre del tag creado-> ir a New Post->Agregar titulo del post->ir a Settings->en la lista de Tags seleccionar el tag creado->ir a Preview->ir a Posts->ir a Sign out-> Validar que exista el botón "Sign in"|Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
+
+16|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+17|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+18|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+19|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+20|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+21|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+22|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+23|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+24|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+25|Members|ME01||Aleatorio/A priori/pseudo|Faker|Arturo
+
+
+
