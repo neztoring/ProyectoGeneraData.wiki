@@ -288,7 +288,7 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 
 **- API en Mockaroo**
 
-**- Para Login y Tag**
+- Para Login y Tag
 La siguientes es la estructura de los elementos para ser retornados por el API
 ![image](https://user-images.githubusercontent.com/20029761/204061228-16c05282-80f8-41c6-8603-f7c510d9a5c8.png)
 *El campo **empty_field** se genera para los escenarios donde se requiere realizar validaciones de obligatoriedad
@@ -298,7 +298,6 @@ La siguientes es la estructura de los elementos para ser retornados por el API
 
 ![image](https://user-images.githubusercontent.com/20029761/204062516-f6a0933f-ee27-4881-80a9-0c6a6a5be0e3.png)
 
-***
 - Para Page
 
 ![image](https://user-images.githubusercontent.com/39011208/204145169-f6af992b-316f-4e30-87c4-fd7782d73984.png)
@@ -307,6 +306,12 @@ La siguientes es la estructura de los elementos para ser retornados por el API
 * Esta es la info de la API expuesta y se generan 100 elementos en cada request.
 
 ![image](https://user-images.githubusercontent.com/39011208/204145572-4a0d4315-dffd-4a2c-ba59-2775981c7259.png)
+
+- Para Integration
+![image](https://user-images.githubusercontent.com/111167445/204179573-a89fdfb0-62a3-4402-81d4-2efeeb1eed0d.png)
+![image](https://user-images.githubusercontent.com/111167445/204179600-5b678ccf-4794-493d-b4a1-004f3921dc49.png)
+* Esta es la info de la API expuesta y se generan 100 elementos en cada request.
+![image](https://user-images.githubusercontent.com/111167445/204179737-89987aa4-c096-4796-879f-ac251a366def.png)
 
 
 **- Escenarios de pruebas en el proyecto**:
