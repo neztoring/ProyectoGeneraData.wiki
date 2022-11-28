@@ -57,10 +57,11 @@
 |55|Post|POSTSETTINGS06|Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Ingresar Post URL con 191 caracteres -> Validar que el botón Publish aparezca|Aleatorio|Faker|Miguel|
 |56|Post|POSTSETTINGS07|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Ingresar Post URL con 192 caracteres -> Validar que aparezca el mensaje ""URL cannot be longer than 191 characters."" -> Validar que el botón Publish aparezca"|Aleatorio|Faker|Miguel|
 |57|Post|POSTSETTINGS08|Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Header con texto plano de 65535 caracteres -> Validar que el botón Publish aparezca|Aleatorio|Faker|Miguel|
-|58|Post|POSTSETTINGS09|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Header con texto plano de 65536 caracteres -> Verificar mensaje ""Header code cannot be longer than 65535 characters."""|Aleatorio|Faker|Miguel|
+|58|Post|POSTSETTINGS09|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Header con texto plano de 65536 caracteres -> Verificar mensaje "Header code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
 |59|Post|POSTSETTINGS10|Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con texto plano de 65535 caracteres -> Validar que el botón Publish aparezca|Aleatorio|Faker|Miguel|
-|60|Post|POSTSETTINGS11|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con texto plano de 65536 caracteres -> Verificar mensaje ""Footer code cannot be longer than 65535 characters."""|Aleatorio|Faker|Miguel|
-
+|60|Post|POSTSETTINGS11|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con texto plano de 65536 caracteres -> Verificar mensaje "Footer code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
+|61|Post|POSTSETTINGS12|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Header con código HTML de 65536 caracteres -> Verificar mensaje "Header code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
+|62|Post|POSTSETTINGS13|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con código HTML de 65536 caracteres -> Verificar mensaje "Footer code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
 
 *Por cada estategia indicada en la columna **Estrategia**, en el código se escribe un test diferente para el escenario de prueba.
 
@@ -76,5 +77,5 @@
 |Profile|18|
 |Pages|30|
 |Posts|4|
-|Post Settings|11|
-|**TOTAL**|118|
+|Post Settings|13|
+|**TOTAL**|120|
