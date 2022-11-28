@@ -69,10 +69,12 @@
 
 |Funcionalidad|Total Escenarios de prueba|
 |-------------|--------------------------|
-|LOGIN|22|
-|TAGS|21|
+|Login|22|
+|Tags|21|
 |Members|10|
 |Integration|2|
 |Profile|18|
 |Pages|30|
-|**TOTAL**|103|
+|Posts|4|
+|Post Settings|11|
+|**TOTAL**|118|
