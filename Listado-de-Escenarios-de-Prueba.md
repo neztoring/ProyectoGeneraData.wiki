@@ -62,6 +62,7 @@
 |60|Post|POSTSETTINGS11|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con texto plano de 65536 caracteres -> Verificar mensaje "Footer code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
 |61|Post|POSTSETTINGS12|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Header con código HTML de 65536 caracteres -> Verificar mensaje "Header code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
 |62|Post|POSTSETTINGS13|"Autenticarse -> Ir a Posts -> Ir a New Post -> Agregar Post Title -> Desplegar Post settings -> Seleccionar Code Injection -> Ingresar Post Footer con código HTML de 65536 caracteres -> Verificar mensaje "Footer code cannot be longer than 65535 characters."|Aleatorio|Faker|Miguel|
+63|Tag|TAG08|Autenticarse->Ir a Tags->Ir a New Tag->Agregar datos en la sección "Basic Settings", Exandir la sección Facebook Card, en el campo Facebook Title ingresar un datos que tenga una longitid superior a 348->ir a Save-> Validar que se muestre el mensaje "Validation error, cannot save tag" |Aleatorio/A priori/pseudo|Faker/Mockaroo/Mockaroo|Nestor
 
 *Por cada estategia indicada en la columna **Estrategia**, en el código se escribe un test diferente para el escenario de prueba.
 
@@ -71,11 +72,11 @@
 |Funcionalidad|Total Escenarios de prueba|
 |-------------|--------------------------|
 |Login|22|
-|Tags|21|
+|Tags|24|
 |Members|10|
 |Integration|2|
 |Profile|18|
 |Pages|30|
 |Posts|4|
 |Post Settings|13|
-|**TOTAL**|120|
+|**TOTAL**|123|
