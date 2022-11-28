@@ -185,12 +185,14 @@ En el [Listado Escenarios de Prueba](Listado-de-Escenarios-de-Prueba) los escena
 *El campo **empty_field** se genera para los escenarios donde se requiere realizar validaciones de obligatoriedad
 ![image](https://user-images.githubusercontent.com/20029761/204061342-b6d0aa93-9b33-4254-8bb2-525f433fcab3.png)
 
-***
 - Para Page
 
 ![image](https://user-images.githubusercontent.com/39011208/204145169-f6af992b-316f-4e30-87c4-fd7782d73984.png)
 ![image](https://user-images.githubusercontent.com/39011208/204145201-4243eb4a-a290-4acb-b724-e8f33fd7a011.png)
 
+- Para Profile
+![image](https://user-images.githubusercontent.com/111167445/204179304-19111107-1be1-4e9c-9037-ce67d66b66e0.png)
+![image](https://user-images.githubusercontent.com/111167445/204179374-60711650-a0c6-4def-bcfe-058ac3a26286.png)
 
 
 **- Escenarios de pruebas en el proyecto**:
