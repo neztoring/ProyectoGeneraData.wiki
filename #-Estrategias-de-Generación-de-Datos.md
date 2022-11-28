@@ -8,6 +8,8 @@
 
 - Para la implementación de los escenarios de prueba se utilizó la herramienta Playwright y el lenguaje TypeScript
 
+- Para la generación del código de los escenarios de pruebas nos apoyamos en la funcionalidad de Record and Replay que trae la herramienta Playwright
+
 ***
 # Generación Datos Aleartorio - Faker
 ***
